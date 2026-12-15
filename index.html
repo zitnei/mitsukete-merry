@@ -743,7 +743,6 @@ function hitR(d){return Math.min(Math.max(HIT_MIN,d.hit*HIT_BOOST),d.cap==null?1
 function svgPoint(svg,e){const pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;return pt.matrixTransform(svg.getScreenCTM().inverse())}
 function onBoard(e){
   if(!G.running||G.paused)return;
-  if(e.isPrimary===false)return;   // touch panel: only the first finger counts
   const svg=e.currentTarget, p=svgPoint(svg,e);
   let best=null,bd=1e9;
   // prefer the nearest NOT-yet-found difference, so generous click areas never get "stolen" by found ones
@@ -1106,13 +1105,28 @@ function refreshTitle(){
 /* ================= wiring ================= */
 document.querySelectorAll('.mode[data-mode]').forEach(b=>b.onclick=()=>{ac();SE.click();startMode(b.dataset.mode)});
 // only the RIGHT (changed) picture is played; the left one is just the model to look at
-svgR.addEventListener('pointerdown',onBoard);
+/* Taps on the picture are caught on the whole page and checked by position, so they work on every
+   touch board: old Android Chrome without pointer events (touch/mouse events instead), IR frames that
+   report every finger as "not primary", and anything lying on top of the picture. */
+let lastBoardTap=0;
+function boardTap(x,y,type,target){
+  if(target&&target.closest&&target.closest('button,.ov.on,#zoom,.card,#teams,.reviewbar'))return;
+  const r=svgR.getBoundingClientRect();if(!r.width||x<r.left||x>r.right||y<r.top||y>r.bottom)return;
+  const now=Date.now();if(now-lastBoardTap<350)return;lastBoardTap=now;   // one tap = one answer (touch + mouse twins)
+  const ev={currentTarget:svgR,clientX:x,clientY:y,pointerType:type};
+  if(type!=='mouse'){moveRing(ev);clearTimeout(ringT);ringT=setTimeout(()=>rings.forEach(r=>r.classList.remove('on')),700)}
+  onBoard(ev);
+}
+if(window.PointerEvent)document.addEventListener('pointerdown',e=>boardTap(e.clientX,e.clientY,e.pointerType||'touch',e.target),true);
+else{
+  document.addEventListener('touchstart',e=>{const t=e.changedTouches[0];if(t)boardTap(t.clientX,t.clientY,'touch',e.target)},{capture:true,passive:true});
+  document.addEventListener('mousedown',e=>boardTap(e.clientX,e.clientY,'mouse',e.target),true);
+}
 // big ring that follows the mouse and appears at the SAME spot on both pictures (easy to see on a projector)
 const rings=[svgR].map(s=>{const r=document.createElement('div');r.className='ring';s.parentNode.appendChild(r);return r});
 function moveRing(e){const p=svgPoint(e.currentTarget,e);rings.forEach(r=>{r.style.left=(p.x/W*100)+'%';r.style.top=(p.y/H*100)+'%';r.classList.add('on')})}
 let ringT=0;
 [svgR].forEach(s=>{s.addEventListener('pointermove',moveRing);
-  s.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;moveRing(e);clearTimeout(ringT);ringT=setTimeout(()=>rings.forEach(r=>r.classList.remove('on')),700)});
   s.addEventListener('pointerleave',e=>{if(e.pointerType!=='mouse')return;rings.forEach(r=>r.classList.remove('on'))})});
 document.addEventListener('contextmenu',e=>e.preventDefault());   // no long-press menu on the touch panel
 $('#fsBtn').onclick=()=>{SE.click();const d=document;if(d.fullscreenElement)d.exitFullscreen();else d.documentElement.requestFullscreen&&d.documentElement.requestFullscreen().catch(()=>{})};

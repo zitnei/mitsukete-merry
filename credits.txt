@@ -1,0 +1,65 @@
+写真クレジット（すべて CC0 / 著作権放棄。Openverse 経由で取得）
+
+p01.jpg	Free Christmas cookie, dessert image	不明	CC0	https://www.rawpixel.com/image/5914037/image-aesthetic-xmas-public-domain
+p02.jpg	Free Christmas cookies background image	不明	CC0	https://www.rawpixel.com/image/5927530/photo-image-background-xmas-public-domain
+p03.jpg	Christmas Cookies	不明	CC0	https://www.rawpixel.com/image/5970024/christmas-cookies
+p05.jpg	Christmas Decorations	Seacoast Sage	CC0	https://stocksnap.io/photo/christmas-decorations-QTJ2WPJWJZ
+p08.jpg	Christmas Background	Travel Photographer	CC0	https://stocksnap.io/photo/christmas-background-R7RWYRIPB0
+p09.jpg	Christmas Background	Travel Photographer	CC0	https://stocksnap.io/photo/christmas-background-GMNRQRWEHD
+p18.jpg	Christmas Ornaments	Michal Kulesza	CC0	https://stocksnap.io/photo/christmas-ornaments-OPGKG6MWC7
+p20.jpg	Free glass ball, Christmas ornament	不明	CC0	https://www.rawpixel.com/image/5923317/photo-image-background-xmas-public-domain
+p21.jpg	Christmas ornaments	Topher	CC0	https://wordpress.org/photos/photo/8756387d13/
+p22.jpg	Christmas Presents	Pawel Kadysz	CC0	https://stocksnap.io/photo/christmas-presents-AIY0GLS5XD
+p23.jpg	Free Christmas presents image	不明	CC0	https://www.rawpixel.com/image/5915971/photo-image-background-xmas-public-domain
+p24.jpg	Free Christmas presents image	不明	CC0	https://www.rawpixel.com/image/5920383/photo-image-background-xmas-public-domain
+p25.jpg	Free Christmas presents image	不明	CC0	https://www.rawpixel.com/image/5917232/photo-image-background-xmas-public-domain
+p27.jpg	Free Christmas table image	不明	CC0	https://www.rawpixel.com/image/5917737/image-background-xmas-new-year
+p29.jpg	Gift Box	George Dolgikh	CC0	https://stocksnap.io/photo/gift-box-KBGJKIUPDH
+p30.jpg	Christmas Tree	Pexels	CC0	https://stocksnap.io/photo/christmas-tree-GL4ERI3S31
+p31.jpg	Christmas Tree	Aaron Burden	CC0	https://stocksnap.io/photo/christmas-tree-FJJVRK164H
+p33.jpg	Christmas Tree	Pawel Kadysz	CC0	https://stocksnap.io/photo/christmas-tree-O7R5XV5J2W
+p34.jpg	Christmas Wreath	Dave Meier	CC0	https://stocksnap.io/photo/christmas-wreath-1D6D6105AE
+p35.jpg	Christmas Wreath	Kelly Ishmael	CC0	https://stocksnap.io/photo/christmas-wreath-FPKEVOM0F8
+p36.jpg	Christmas wreath red bow pinecones	不明	CC0	https://www.rawpixel.com/image/3296291/free-photo-image-bow-cc0-christmas-background
+p37.jpg	Christmas Wreath	不明	CC0	https://www.rawpixel.com/image/5969033/christmas-wreath
+p38.jpg	Gingerbread Cookies	Pexels	CC0	https://stocksnap.io/photo/gingerbread-cookies-YH7I1ZI4V4
+p41.jpg	Gingerbread House	Nathan Anderson	CC0	https://stocksnap.io/photo/gingerbread-house-AH83EV0GWF
+p42.jpg	Santa Decoration	Seacoast Sage	CC0	https://stocksnap.io/photo/santa-decoration-YDPZWDJRIA
+p44.jpg	Snow Winter	Jeffrey Wegrzyn	CC0	https://stocksnap.io/photo/snow-winter-8WJU5DZ82Z
+
+# BGM（music フォルダ）— 曲はすべてパブリックドメイン、演奏は CC BY 3.0（作者名の表示が条件）
+m01.mp3	Jingle Bells	Kevin MacLeod (incompetech.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Jingle_Bells_(ISRC_USUAN1100187).mp3
+m02.mp3	We Wish you a Merry Christmas	Kevin MacLeod (incompetech.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:We_Wish_you_a_Merry_Christmas_(ISRC_USUAN1100369).mp3
+m03.mp3	Silent Night	Kevin MacLeod (incompetech.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Silent_Night_(ISRC_USUAN1100075).mp3
+m04.mp3	Deck the Halls A	Kevin MacLeod (incompetech.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Deck_the_Halls_A_(ISRC_USUAN1100263).mp3
+m05.mp3	Angels We Have Heard on High	Kevin MacLeod (incompetech.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Angels_We_Have_Heard_on_High_(ISRC_USUAN1100329).mp3
+m06.mp3	Up on a Housetop	Kevin MacLeod (incompetech.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Up_on_a_Housetop_(ISRC_USUAN1100365).mp3
+m07.mp3	Dance of the Sugar Plum Fairies	Kevin MacLeod (incompetech.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Dance_of_the_Sugar_Plum_Fairies_(ISRC_USUAN1100270).mp3
+m08.mp3	Joy to the World	Jason Shaw (audionautix.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Audionautix-com-ccby-joytotheworld.mp3
+m09.mp3	Hark the Herald Angels (EDM)	Jason Shaw (audionautix.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Audionautix-com-ccby-harktheheraldangelsedm.mp3
+m10.ogg	Carol Of The Bells	Sauniks	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Sauniks_-_Carol_Of_The_Bells.ogg
+m11.mp3	O Christmas Tree	Gerry Baird	CC BY 3.0	https://www.jamendo.com/track/1198558
+m12.mp3	The First Noel	Gerry Baird	CC BY 3.0	https://www.jamendo.com/track/1198567
+m13.mp3	Jolly Old Saint Nicholas	Gerry Baird	CC BY 3.0	https://www.jamendo.com/track/1198563
+m14.mp3	O Little Town of Bethlehem	Gerry Baird	CC BY 3.0	https://www.jamendo.com/track/1198566
+m15.mp3	Away in a Manger	Jason Shaw (audionautix.com)	CC BY 3.0	https://commons.wikimedia.org/wiki/File:Audionautix-com-ccby-awayinamanger.mp3
+m16.ogg	Auld Lang Syne	John Bartmann	CC BY 4.0	https://commons.wikimedia.org/wiki/File:John_Bartmann_-_Auld_Lang_Syne.ogg
+
+# 効果音（se フォルダ）— すべて CC0 またはパブリックドメイン（作者表示は不要。感謝をこめて記載）
+# ※ 複数の素材を切り出し・音量調整・合成して作っています
+start.mp3	ゲーム開始（シャンシャンシャン）	Sleigh bells.wav / The Midnite Wolf	CC0	https://commons.wikimedia.org/wiki/File:Sleigh_bells.wav
+click.mp3	クリック（ポコッ）	Interface Sounds: drop_001 / Kenney (kenney.nl)	CC0	https://kenney.nl/assets/interface-sounds
+correct.mp3	正解（ピンポーン＋キラキラ）	Airplane Chime Sound Effect / Sharelk	CC0	https://commons.wikimedia.org/wiki/File:Airplane_Chime_Sound_Effect.ogg
+			＋ Interface Sounds: glass_004 / Kenney	CC0	https://kenney.nl/assets/interface-sounds
+wrong.mp3	不正解（ブブッ）	Interface Sounds: error_004 / Kenney	CC0	https://kenney.nl/assets/interface-sounds
+combo.mp3	連続正解（チャリンチャリン）	Coins dropped in metallic moneybox 0 / ezwa	Public domain	https://commons.wikimedia.org/wiki/File:Coins_dropped_in_metallic_moneybox_0.ogg
+			＋ Interface Sounds: glass_001 / Kenney	CC0	https://kenney.nl/assets/interface-sounds
+clock.wav	残り30秒（チクタク・ループ）	Clock ticking.ogg / natalie	Public domain	https://commons.wikimedia.org/wiki/File:Clock_ticking.ogg
+beep.mp3	残り5秒（ピッ）	Interface Sounds: select_001 / Kenney	CC0	https://kenney.nl/assets/interface-sounds
+allclear.mp3	全問正解（ベル＋ファンファーレ）	clock-chime-tubebells-handbells-vibes / gsb1039	CC0	https://commons.wikimedia.org/wiki/File:415061_gsb1039_clock-chime-tubebells-handbells-vibes.wav
+			＋ Sleigh bells.wav ＋ Music Jingles: jingles_NES00 / Kenney	CC0	https://kenney.nl/assets/music-jingles
+timeup.mp3	時間切れ（ポーン）	Airplane Chime Sound Effect / Sharelk	CC0	https://commons.wikimedia.org/wiki/File:Airplane_Chime_Sound_Effect.ogg
+drumroll.mp3	結果発表（ドラムロール）	Long Drum Roll with Cymbal Crash at End / Ddis tts	CC0	https://commons.wikimedia.org/wiki/File:Long_Drum_Roll_with_Cymbal_Crash_at_End.wav
+winner.mp3	優勝チーム発表（ファンファーレ＋拍手）	Music Jingles: jingles_NES00 / Kenney	CC0	https://kenney.nl/assets/music-jingles
+			＋ 277021 sandermotions applause-2 / Sandermotions	CC0	https://commons.wikimedia.org/wiki/File:277021_sandermotions_applause-2.wav
+			＋ Sleigh bells.wav	CC0

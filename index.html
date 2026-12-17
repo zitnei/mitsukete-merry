@@ -220,6 +220,14 @@ body.pres.review .board{width:min(48vw,(100vh - 300px - 10vh)*1.5)}
 @media (orientation:portrait){
   body.pres .board{width:min(94vw,(100vh - 380px - 6vh)/2*1.5)}
 }
+/* the RIGHT picture is the one you play on: thick glowing gold frame + big label; the left one is plain */
+.board.model{border-color:#b0bec5;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.board.play{outline:8px solid #ffd54f;outline-offset:-8px;box-shadow:0 0 0 4px #e53935,0 0 28px 8px rgba(255,213,79,.75);animation:playGlow 1.4s ease-in-out infinite alternate}
+@keyframes playGlow{from{box-shadow:0 0 0 4px #e53935,0 0 14px 4px rgba(255,213,79,.45)}to{box-shadow:0 0 0 4px #e53935,0 0 34px 12px rgba(255,213,79,.9)}}
+.board.play .lbl{z-index:3;top:12px;left:50%;transform:translateX(-50%);background:#e53935;color:#fff;font-size:20px;padding:4px 16px;border-radius:999px;border:3px solid #ffd54f;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.board.model .lbl{font-size:15px}
+body.review .board.play,body:not(.pres) .board.play{animation:none}
+@media (prefers-reduced-motion:reduce){.board.play{animation:none}}
 </style>
 </head>
 <body>
@@ -268,8 +276,8 @@ body.pres.review .board{width:min(48vw,(100vh - 300px - 10vh)*1.5)}
   </div>
   <div class="guide" id="guide">みぎの 絵で ちがうところを クリックしよう！</div>
   <div class="boards" id="boards">
-    <div class="board"><span class="lbl">ひだり（おてほん）</span><canvas id="cvL" width="960" height="640"></canvas><svg id="svgL" viewBox="0 0 960 640"></svg></div>
-    <div class="board"><span class="lbl">みぎ 🔍 ここを クリック</span><canvas id="cvR" width="960" height="640"></canvas><svg id="svgR" viewBox="0 0 960 640"></svg></div>
+    <div class="board model"><span class="lbl">ひだり おてほん（みるだけ）</span><canvas id="cvL" width="960" height="640"></canvas><svg id="svgL" viewBox="0 0 960 640"></svg></div>
+    <div class="board play"><span class="lbl">👆 ここを タッチ！</span><canvas id="cvR" width="960" height="640"></canvas><svg id="svgR" viewBox="0 0 960 640"></svg></div>
   </div>
   <div class="teams" id="teams"></div>
   <div class="reviewbar">

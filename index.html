@@ -208,6 +208,18 @@ body.pres .board{width:min(48vw,(100vh - 230px)*1.5)}
 #count.on{display:flex}
 #count span{font-size:min(30vw,220px);font-weight:800;color:#fff;text-shadow:0 8px 0 var(--red-d),0 0 40px var(--gold);animation:cnt .7s ease-out}
 @keyframes cnt{from{transform:scale(2.2);opacity:0}}
+/* team mode: lift the team buttons up from the bottom edge, and keep the pictures above them */
+body.pres .teams{padding-bottom:calc(12px + 6vh)}
+body.pres .reviewbar{padding-bottom:calc(12px + 4vh)}
+body.pres .board{width:min(48vw,(100vh - 230px - 6vh)*1.5)}
+body.pres.review .board{width:min(48vw,(100vh - 300px - 10vh)*1.5)}
+@media (pointer:coarse){
+  body.pres .board{width:min(44vw,(100vh - 300px - 6vh)*1.5)}
+  body.pres.review .board{width:min(44vw,(100vh - 380px - 10vh)*1.5)}
+}
+@media (orientation:portrait){
+  body.pres .board{width:min(94vw,(100vh - 380px - 6vh)/2*1.5)}
+}
 </style>
 </head>
 <body>

@@ -228,6 +228,10 @@ body.pres.review .board{width:min(48vw,(100vh - 300px - 10vh)*1.5)}
 .board.model .lbl{font-size:15px}
 body.review .board.play,body:not(.pres) .board.play{animation:none}
 @media (prefers-reduced-motion:reduce){.board.play{animation:none}}
+/* team mode: the message line above the pictures always stays ONE line with a fixed height,
+   so the pictures and team buttons never jump down when a team starts answering */
+body.pres .guide{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:96vw;height:clamp(28px,3vw,40px);line-height:clamp(28px,3vw,40px);margin:8px 0 2px;font-size:clamp(14px,1.7vw,20px)}
+body.pres .guide.big{font-size:clamp(16px,1.9vw,24px)}
 </style>
 </head>
 <body>
@@ -946,7 +950,7 @@ function pickTeam(i){
     if(G.ans.left<=0){endAnswer('time');return}ansMsg()},1000);
 }
 function ansMsg(){const t=TEAMS[G.ans.team],g=$('#guide');g.classList.add('big');
-  g.innerHTML=`<span class="tn" style="background:${t.c}">${t.e} ${t.name}チーム</span> ⏸ タイマー ストップ中！ ちがう ところに 📍ピンを たてて！ のこり <b>${G.ans.left}</b>びょう`}
+  g.innerHTML=`<span class="tn" style="background:${t.c}">${t.e} ${t.name}チーム</span> 📍ピンを たてて！ のこり <b>${G.ans.left}</b>びょう`}
 function endAnswer(why){
   clearInterval(G.ansIv);G.ans=null;renderTeams();$('#timer').classList.remove('stopped');
   if(why==='time'){SE.timeup();toast('じかんぎれ！ ほかのチームも どうぞ')}
